@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Googleフォント -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <title>ロボたとすぐるくん｜カレンダー一覧</title>
+</head>
+
+<body>
+
+  <div id="wrap">
+
+    <!-- ヘッダー -->
+    <header>
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/rogo.png" alt="ロボた">
+          <h1>ロボたとすぐるくん</h1>
+        </a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="index.html#calendar">カレンダー</a></li>
+          <li><a href="index.html#about">こだわり</a></li>
+          <li><a href="index.html#use">使い方</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- カレンダー一覧　-->
+     <main class="calendar-page">
+
+        <h2 class="page-title">カレンダー一覧</h2>
+        <p class="page-text">
+            好きなサイズを選んで、ダウンロードしてね♪
+        </p>
+
+        <!-- 年の切り替えボタン -->
+        <div class="year-tabs">
+            <input type="radio" name="year" id="year-2027" checked>
+            <label for="year-2027">2027年</label>
+
+            <input type="radio" name="year" id="year-2028">
+            <label for="year-2028">2028年</label>
+        </div>
+
+        <!-- サイズ切り替え -->
+         <div class="size-tabs">
+            <input type="radio" name="calendar-size" id="tab-a4" checked>
+            <label for="tab-a4">A4サイズ</label>
+
+            <input type="radio" name="calendar-size" id="tab-desk">
+            <label for="tab-desk">卓上サイズ</label>
+
+            <input type="radio" name="calendar-size" id="tab-card">
+            <label for="tab-card">名刺サイズ</label>
+         </div>
+
+         <!-- A4サイズ -->
+          <section class="calendar-pane panel-a4">
+            <h3 class="panel-title">A4サイズ</h3>
+            <div class="calendar-slider">
+                <button class="slider-arrow prev" type="button" aria-label="前のカレンダー">
+            ◀
+          </button>
+            <div class="calendar-preview">
+            <img src="images/2027カレンダー(A4サイズ)-01.jpg" alt="A4サイズのカレンダー">
+          </div>
+
+          <div class="calendar-preview">
+            <img src="images/2027カレンダー(A4サイズ)-02.jpg" alt="A4サイズのカレンダー">
+          </div>
+
+          <div class="calendar-preview">
+            <img src="images/2027カレンダー(A4サイズ)-03.jpg" alt="A4サイズのカレンダー">
+          </div>
+
+          <button class="slider-arrow next" type="button" aria-label="次のカレンダー">
+            ▶
+          </button>
+
+        </div>
+
+        <a href="#" class="download-button">ダウンロードする</a>
+        <a href="PDF/2027カレンダー(A4サイズ).pdf" class="download-all-button">まとめてダウンロード！</a>
+
+      </section>
+
+
+      <!-- 卓上サイズ -->
+      <section class="calendar-panel panel-desk">
+
+        <h3 class="panel-title">卓上サイズ</h3>
+
+        <div class="calendar-slider">
+
+          <button class="slider-arrow prev" type="button" aria-label="前のカレンダー">
+            ◀
+          </button>
+
+          <div class="calendar-preview">
+            <img src="images/2027カレンダー（卓上サイズ）-01.jpg" alt="卓上サイズのカレンダー">
+          </div>
+
+          <div class="calendar-preview">
+            <img src="images/2027カレンダー（卓上サイズ）-02.jpg" alt="卓上サイズのカレンダー">
+          </div>
+
+          <div class="calendar-preview">
+            <img src="images/2027カレンダー（卓上サイズ）-03.jpg" alt="卓上サイズのカレンダー">
+          </div>
+
+          <button class="slider-arrow next" type="button" aria-label="次のカレンダー">
+            ▶
+          </button>
+
+        </div>
+
+        <a href="" class="download-button">ダウンロードする</a>
+        <a href="" class="download-all-button">まとめてダウンロード！</a>
+
+      </section>
+
+
+      <!-- 名刺サイズ -->
+      <section class="calendar-panel panel-card">
+
+        <h3 class="panel-title">名刺サイズ</h3>
+
+        <div class="calendar-slider">
+
+          <button class="slider-arrow prev" type="button" aria-label="前のカレンダー">
+            ◀
+          </button>
+
+          <div class="calendar-preview">
+            <img src="images/card-01.png" alt="名刺サイズのカレンダー">
+          </div>
+
+          <div class="calendar-preview">
+            <img src="images/card-02.png" alt="名刺サイズのカレンダー">
+          </div>
+
+          <div class="calendar-preview">
+            <img src="images/card-03.png" alt="名刺サイズのカレンダー">
+          </div>
+
+          <button class="slider-arrow next" type="button" aria-label="次のカレンダー">
+            ▶
+          </button>
+
+        </div>
+
+        <a href="#" class="download-button">ダウンロードする</a>
+        <a href="#" class="download-all-button">まとめてダウンロード！</a>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>

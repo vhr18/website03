@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+<!-- グーグルフォントのコード -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ロボたとすぐるくん</title>
+</head>
+
+    <body>
+
+      <div id="wrap">
+
+        <header>
+          <div class="logo">
+            <a href="index.html">
+            <img src="images/rogo.png" alt="">
+            <h1>ロボたとすぐるくん</h1>
+            </a>
+          </div>
+
+          <nav>
+            <ul>
+              <li><a href="index.html">ホーム</a></li>
+              <li><a href="#calendar">カレンダー</a></li>
+              <li><a href="#about">こだわり</a></li>
+              <li><a href="#use">使い方</a></li>
+            </ul>
+          </nav>
+        </header>
+
+      </div>
+
+  <main>
+  <section class="main-visual">
+
+    <div class="slider">
+      <div class="slider-track">
+        <div class="slide">
+          <img src="images/main01.HEIC" alt="">
+        </div>
+        <div class="slide">
+          <img src="images/main03.HEIC" alt="">
+        </div>
+        <div class="slide">
+          <img src="images/main02.HEIC" alt="">
+        </div>
+        <div class="slide">
+          <img src="images/main04.HEIC" alt="">
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-dots">
+      <button class="dot" aria-label="1枚目"></button>
+      <button class="dot" aria-label="2枚目"></button>
+      <button class="dot" aria-label="3枚目"></button>
+      <button class="dot" aria-label="4枚目"></button>
+    </div>
+  </section>
+
+  <!--　カレンダーを選ぶ -->
+  <section class="calendar-choice" id="calendar">
+      <h2>カレンダーを選ぼう！</h2>
+      <p class="calendar-text">
+        カレンダーは全部で３種類！<br>
+        飾ったり、持ち歩いたり、好きな使い方を見つけてね♪
+      </p>
+
+    <div class="calendar-list">
+      <!--　A4サイズ -->
+      <div class="calendar-card">
+        <img src="images/kabe.png" alt="">
+        <h3>A４サイズ</h3>
+        <p>壁に飾れるサイズだよ</p>
+        <a href="calendar.html">詳しくみる→</a>
+      </div>
+
+      <!-- 卓上サイズ　-->
+       <div class="calendar-card">
+        <img src="images/taku.png" alt="">
+        <h3>卓上サイズ</h3>
+        <p>机の上に置けるサイズだよ</p>
+        <a href="calendar.html">詳しくみる→</a>
+       </div>
+
+      <!-- 名刺サイズ　-->
+       <div class="calendar-card">
+        <img src="images/mei.png" alt="">
+        <h3>名刺サイズ</h3>
+        <p>スマホに挟めるサイズだよ</p>
+        <a href="calendar.html">詳しくみる→</a>
+       </div>
+    </div>
+
+    <a href="calendar.html" class="all-calendar">すべてみる→</a>
+  </section>
+
+
+  <!-- このカレンダーについて -->
+   <section class="calendar-about" id="about">
+    <h2>このカレンダーについて</h2>
+    <p class="about-text">
+      カレンダーについてのこだわりをまとめました。
+    </p>
+
+    <div class="about-list">
+
+    <div class="about-item">
+      <div class="fukidashi01">01</div>
+      <div class="about-label">
+        <h3>塗って、飾って、毎日見る</h3>
+        <p>
+          自分で色を塗り、飾ることで<br>
+          毎日見る習慣を作ります。
+        </p>
+      </div>
+    </div>
+
+    <div class="about-item">
+      <div class="fukidashi02">02</div>
+      <div class="about-label">
+        <h3>親しみやすいデザイン</h3>
+        <p>
+          子どもから大人まで楽しめる、<br>
+          親しみやすいイラストにしました。
+        </p>
+      </div>
+    </div>
+
+    <div class="about-item">
+      <div class="fukidashi03">03</div>
+      <div class="about-label">
+        <h3>３種類のカレンダー</h3>
+        <p>
+          暮らしに合わせて選べる、<br>
+          カレンダーを作りました。
+        </p>
+      </div>
+    </div>
+
+    </div>
+    </section>
+
+
+    <!-- カレンダーの使い方-->
+    <section class="calendar-use" id="use">
+      <h2>カレンダーの使い方</h2>
+      <p class="use-text">
+        ３つのステップで、自分だけのカレンダーを作ってみよう！
+      </p>
+
+    <!-- ステップの数字と矢印 -->
+      <div class="use-number-list">
+        <div class="use-number">1</div>
+        <div class="use-arrow"></div>
+
+        <div class="use-number">2</div>
+        <div class="use-arrow"></div>
+
+        <div class="use-number">3</div>
+      </div>
+      
+      <!-- ステップ１ -->
+      <div class="use-list">
+
+      <div class="use-card">
+        <p class="step-number">STEP1</p>
+        <div class="use-image">
+          <img src="images/sample01.jpg" alt="">
+        </div>
+        <p>
+          好きなサイズのカレンダーを<br>
+          選んでダウンロード！
+        </p>
+      </div>
+
+      <!-- ステップ２ -->
+      <div class="use-card">
+        <p class="step-number">STEP2</p>
+        <div class="use-image">
+          <img src="images/sample01.jpg" alt="">
+        </div>
+        <p>
+          印刷したら色鉛筆やペンを使って<br>
+          自由に色を塗ろう！
+        </p>
+      </div>
+
+      <!-- ステップ３ -->
+      <div class="use-card">
+
+        <p class="step-number">STEP3</p>
+        <div class="use-image">
+          <img src="images/sample01.jpg" alt="">
+        </div>
+        <p>
+          カレンダーが完成したら、<br>
+          好きな場所に飾ろう！
+        </p>
+      </div>
+    </div>
+    </div>
+    </section>
+
+
+  </main>
+
+  </body>
+</html>
